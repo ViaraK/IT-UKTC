@@ -1,0 +1,126 @@
+/* ===========================
+   Основни настройки
+=========================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease, color 0.3s ease;
+    color: #333;
+}
+
+/* ===========================
+   Графично поле (Контейнер)
+=========================== */
+.graphic-panel {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 1.6em;
+    color: #333;
+}
+
+/* ===========================
+   Бутон за тема (Лилав градиент)
+=========================== */
+.theme-div {
+    display: block;
+    width: 100%;
+    margin: 0 auto 20px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #7f5af0, #6c63ff);
+    color: #fff;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.theme-div:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(127, 90, 240, 0.3);
+}
+
+/* ===========================
+   Бутони за действия (Зелен градиент)
+=========================== */
+.graphic-panel .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.graphic-panel .buttons button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(90deg, #28a745, #218838);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.graphic-panel .buttons button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+/* ===========================
+   ТЪМНА ТЕМА (Синхронизирана)
+=========================== */
+body.dark-theme {
+    background: #1a1a2e; /* Тъмносиньото от Админ панела */
+    color: #f0f0f5;
+}
+
+body.dark-theme .graphic-panel {
+    background-color: #16213e;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+body.dark-theme h1 {
+    color: #7f5af0;
+}
+
+/* Бутоните остават със същия градиент, но в тъмна тема изпъкват повече */
+body.dark-theme .graphic-panel .buttons button {
+    background: linear-gradient(90deg, #7f5af0, #6c63ff); /* Сменяме зеленото с лилаво в тъмен режим за по-добър вид */
+}
+
+/* ===========================
+   Съобщения и Адаптивност
+=========================== */
+.success-message { color: #28a745; font-weight: bold; margin-top: 10px; }
+.error-message { color: #ff4757; font-weight: bold; margin-top: 10px; }
+
+@media (max-width: 425px) {
+    .graphic-panel { padding: 20px; }
+    .graphic-panel .buttons button, .theme-div { font-size: 14px; }
+}

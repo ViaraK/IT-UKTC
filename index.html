@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<title>Система за мартеници</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+      <h1>Система за мартеници</h1>
+  </header>
+
+  <main>
+      <!-- Графично поле -->
+      <div class="graphic-panel">
+
+          <!-- Блок за смяна на тема -->
+          <div id="toggleThemeDiv" class="theme-div">Смени тема</div>
+
+          <h2>Изберете действие</h2>
+
+          <div class="buttons">
+              <button onclick="goTo('form.html')">Добави продукт</button>
+              <button onclick="goTo('admin_panel.html')">Админ панел</button>
+              <button onclick="goTo('sales.html')">Продажби</button>
+          </div>
+      </div>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

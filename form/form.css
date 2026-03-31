@@ -1,0 +1,200 @@
+/* ===========================
+   Основни настройки
+=========================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ===========================
+   Контейнер за формата
+=========================== */
+.form-container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 450px;
+    transition: all 0.3s ease;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333; /* Променено от червено, за да съответства на Админ панела */
+}
+
+/* ===========================
+   Етикети и полета
+=========================== */
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    border-color: #7f5af0; /* Лилавия акцент от Админ панела */
+    outline: none;
+    box-shadow: 0 0 5px rgba(127, 90, 240, 0.3);
+}
+
+/* ===========================
+   Бутони (Стил от Админ панела)
+=========================== */
+/* Бутон за Смяна на тема */
+.theme-div {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: linear-gradient(90deg, #7f5af0, #6c63ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+}
+
+/* Бутон Добави Продукт (Вече е зелен като админ бутоните) */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #28a745, #218838);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover, .theme-div:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    filter: brightness(1.1);
+}
+
+/* ===========================
+   Навигационни бутони (ОТДОЛУ)
+=========================== */
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    gap: 10px;
+}
+
+.nav-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    background-color: #6c757d; /* Сиво като back-btn */
+    color: white;
+    text-decoration: none;
+}
+
+.admin-btn {
+    background-color: #333; /* Тъмен акцент за Админ панел бутона */
+}
+
+.nav-btn:hover {
+    filter: brightness(1.2);
+    transform: translateY(-1px);
+}
+
+/* ===========================
+   ТЪМНА ТЕМА (Синхронизирана)
+=========================== */
+body.dark-theme {
+    background: #1a1a2e; /* Цвета от Админ панела */
+    color: #f0f0f5;
+}
+
+body.dark-theme .form-container {
+    background-color: #16213e;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    color: #f0f0f5;
+}
+
+body.dark-theme .form-container h2 {
+    color: #7f5af0; /* Лилавия заглавен цвят */
+}
+
+body.dark-theme .form-container label {
+    color: #d0d0e0;
+}
+
+body.dark-theme .form-container input,
+body.dark-theme .form-container select,
+body.dark-theme .form-container textarea {
+    background-color: #0f3460;
+    color: #fff;
+    border: 1px solid #1b262c;
+}
+
+body.dark-theme .nav-buttons {
+    border-top-color: #1b262c;
+}
+
+body.dark-theme .admin-btn {
+    background-color: #7f5af0;
+}
+
+/* ===========================
+   Съобщения
+=========================== */
+.messages {
+    text-align: center;
+    min-height: 25px;
+    margin-top: 15px;
+}
+
+.success-message { color: #28a745; font-weight: bold; }
+.error-message { color: #ff4757; font-weight: bold; }
+
+/* Responsive */
+@media (max-width: 425px) {
+    .form-container { padding: 20px; }
+    .nav-buttons { flex-direction: column; }
+}

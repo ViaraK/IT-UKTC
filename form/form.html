@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управление на продукти - Мартеници</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Добавяне на нов продукт</h2>
+    
+    <button type="button" id="themeToggle" class="theme-div">Светъл / Тъмен режим</button>
+
+    <form id="productForm">
+        <label for="productName">Име на продукта:</label>
+        <input type="text" id="productName" name="name" placeholder="Пример: Пижо и Пенда класик" required>
+
+        <label for="description">Описание:</label>
+        <textarea id="description" name="description" rows="3" placeholder="Кратко описание на модела..."></textarea>
+
+        <label for="quantity">Количество:</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="1000" placeholder="Брой налични">
+
+        <label for="price">Цена (лв):</label>
+        <input type="number" id="price" name="price" min="0.01" step="0.01" placeholder="0.00">
+
+        <label for="category">Категория:</label>
+        <select id="category" name="category" required>
+            <option value="">-- Изберете категория --</option>
+            <option value="Мъжки мартеници">Мъжки мартеници</option>
+            <option value="Женски мартеници">Женски мартеници</option>
+            <option value="Детски мартеници">Детски мартеници</option>
+            <option value="Бродирани брошки">Бродирани брошки</option>
+            <option value="Мартеници за дома">Мартеници за дома</option>
+            <option value="Универсални мартеници">Универсални мартеници</option>
+        </select>
+
+        <label for="image">Снимка (URL):</label>
+        <input type="text" id="image" name="image" placeholder="">
+
+        <button type="submit">Добави продукт</button>
+    </form>
+
+    <div class="messages">
+        <p id="successMessage" class="success-message"></p>
+        <p id="errorMessage" class="error-message"></p>
+    </div>
+
+    <div class="nav-buttons">
+        <button type="button" onclick="window.location.href='index.html'" class="nav-btn">
+            ← Към началната
+        </button>
+        <button type="button" onclick="window.location.href='admin_panel.html'" class="nav-btn admin-btn">
+            Админ Панел →
+        </button>
+    </div>
+
+    <pre id="result" style="display:none;"></pre>
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>

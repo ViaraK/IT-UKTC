@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ панел – Продукти</title>
+    <link rel="stylesheet" href="admin_panel.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Админ панел – Управление</h1>
+
+    <div class="top-bar">
+        <div class="left-actions">
+            <a href="index.html" class="back-btn">← Начало</a>
+            <a href="form.html" class="add-btn">+ Добави продукт</a>
+        </div>
+        
+        <button id="themeToggle" class="theme-btn">Смени тема</button>
+    </div>
+
+    <div class="categories">
+        <div class="category" data-category="mens">
+            <a href="mens_category.html">
+                <img src="images/categories/mens.png" alt="Мъжки">
+                <span>Мъжки мартеници</span>
+            </a>
+        </div>
+
+        <div class="category" data-category="womens">
+            <a href="womens_category.html">
+                <img src="images/categories/womens.png" alt="Женски">
+                <span>Женски мартеници</span>
+            </a>
+        </div>
+
+        <div class="category" data-category="kids">
+            <a href="kids category.html">
+                <img src="images/categories/kids.png" alt="Детски">
+                <span>Детски мартеници</span>
+            </a>
+        </div>
+
+        <div class="category" data-category="brooches">
+            <a href="brooches category.html">
+                <img src="images/categories/brooches.png" alt="Брошки">
+                <span>Бродирани брошки</span>
+            </a>
+        </div>
+
+        <div class="category" data-category="home">
+            <a href="home category.html">
+                <img src="images/categories/universal.png" alt="За дома">
+                <span>Мартеници за дома</span>
+            </a>
+        </div>
+
+        <div class="category" data-category="universal">
+            <a href="universal category.html">
+                <img src="images/categories/universal.png" alt="Универсални">
+                <span>Универсални мартеници</span>
+            </a>
+        </div>
+    </div>
+
+    <div id="products-list"></div>
+
+</div>
+
+<script src="admin_panel.js"></script>
+
+</body>
+</html>
